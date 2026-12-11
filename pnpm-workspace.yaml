@@ -16,7 +16,7 @@ catalog:
   react: ^19.3.0
   react-aria-components: ^1.21.1
   react-dom: ^19.3.0
-  storybook: ^10.6.0
+  storybook: ^11.0.2
   # Pinned: @astrojs/check 0.9.x supports TypeScript ^5 || ^6 only.
   typescript: ~6.0.3
   vitest: ~4.1.11
